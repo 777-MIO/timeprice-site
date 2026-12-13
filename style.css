@@ -75,3 +75,5 @@ details p{color:var(--muted);margin:10px 0 0}
 .nmsg{min-height:1em;margin:12px 0 4px;font-weight:600}
 .nmsg.ok{color:var(--accent)}.nmsg.err{color:#f87171}
 @media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}h1{font-size:32px}.steps,.plans,.calc-box,.gallery{grid-template-columns:1fr}.gallery img{height:auto}.gallery .narrow img{height:360px;object-fit:cover}.nform{flex-direction:column}.result .big{font-size:44px}}
+.cur-sel{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;font:inherit;font-size:14px;font-weight:600;padding:5px 6px;cursor:pointer;margin-left:6px}
+.cur-sel:focus{outline:none;border-color:var(--accent)}

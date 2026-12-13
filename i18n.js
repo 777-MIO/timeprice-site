@@ -1871,22 +1871,61 @@
 "notifyNote": "リリース時のメール 1 通のみ。スパムなし。"
 }
 };
-  var M = {"en": {"n": "English", "c": "USD", "i": 3000, "p": 249}, "uk": {"n": "Українська", "c": "UAH", "i": 25000, "p": 3999}, "de": {"n": "Deutsch", "c": "EUR", "i": 2500, "p": 199}, "fr": {"n": "Français", "c": "EUR", "i": 2500, "p": 199}, "es": {"n": "Español", "c": "EUR", "i": 2500, "p": 199}, "it": {"n": "Italiano", "c": "EUR", "i": 2500, "p": 199}, "pt": {"n": "Português", "c": "EUR", "i": 2500, "p": 199}, "pl": {"n": "Polski", "c": "PLN", "i": 6500, "p": 899}, "nl": {"n": "Nederlands", "c": "EUR", "i": 2500, "p": 199}, "cs": {"n": "Čeština", "c": "CZK", "i": 40000, "p": 4990}, "sk": {"n": "Slovenčina", "c": "EUR", "i": 2500, "p": 199}, "sl": {"n": "Slovenščina", "c": "EUR", "i": 2500, "p": 199}, "hr": {"n": "Hrvatski", "c": "EUR", "i": 2500, "p": 199}, "sr": {"n": "Српски", "c": "RSD", "i": 100000, "p": 19990}, "bs": {"n": "Bosanski", "c": "BAM", "i": 1800, "p": 299}, "bg": {"n": "Български", "c": "BGN", "i": 2200, "p": 399}, "ro": {"n": "Română", "c": "RON", "i": 5000, "p": 899}, "hu": {"n": "Magyar", "c": "HUF", "i": 450000, "p": 79990}, "el": {"n": "Ελληνικά", "c": "EUR", "i": 2500, "p": 199}, "sv": {"n": "Svenska", "c": "SEK", "i": 30000, "p": 2490}, "da": {"n": "Dansk", "c": "DKK", "i": 25000, "p": 1999}, "nb": {"n": "Norsk", "c": "NOK", "i": 35000, "p": 2990}, "fi": {"n": "Suomi", "c": "EUR", "i": 2500, "p": 199}, "et": {"n": "Eesti", "c": "EUR", "i": 2500, "p": 199}, "lv": {"n": "Latviešu", "c": "EUR", "i": 2500, "p": 199}, "lt": {"n": "Lietuvių", "c": "EUR", "i": 2500, "p": 199}, "is": {"n": "Íslenska", "c": "ISK", "i": 600000, "p": 29990}, "ga": {"n": "Gaeilge", "c": "EUR", "i": 2500, "p": 199}, "mt": {"n": "Malti", "c": "EUR", "i": 2500, "p": 199}, "sq": {"n": "Shqip", "c": "ALL", "i": 70000, "p": 14990}, "mk": {"n": "Македонски", "c": "MKD", "i": 40000, "p": 9990}, "tr": {"n": "Türkçe", "c": "TRY", "i": 40000, "p": 5999}, "zh": {"n": "中文", "c": "CNY", "i": 9000, "p": 1999}, "ja": {"n": "日本語", "c": "JPY", "i": 300000, "p": 29800}};
+  var M = {"en": {"n": "English", "c": "USD"}, "uk": {"n": "Українська", "c": "UAH"}, "de": {"n": "Deutsch", "c": "EUR"}, "fr": {"n": "Français", "c": "EUR"}, "es": {"n": "Español", "c": "EUR"}, "it": {"n": "Italiano", "c": "EUR"}, "pt": {"n": "Português", "c": "EUR"}, "pl": {"n": "Polski", "c": "PLN"}, "nl": {"n": "Nederlands", "c": "EUR"}, "cs": {"n": "Čeština", "c": "CZK"}, "sk": {"n": "Slovenčina", "c": "EUR"}, "sl": {"n": "Slovenščina", "c": "EUR"}, "hr": {"n": "Hrvatski", "c": "EUR"}, "sr": {"n": "Српски", "c": "RSD"}, "bs": {"n": "Bosanski", "c": "BAM"}, "bg": {"n": "Български", "c": "BGN"}, "ro": {"n": "Română", "c": "RON"}, "hu": {"n": "Magyar", "c": "HUF"}, "el": {"n": "Ελληνικά", "c": "EUR"}, "sv": {"n": "Svenska", "c": "SEK"}, "da": {"n": "Dansk", "c": "DKK"}, "nb": {"n": "Norsk", "c": "NOK"}, "fi": {"n": "Suomi", "c": "EUR"}, "et": {"n": "Eesti", "c": "EUR"}, "lv": {"n": "Latviešu", "c": "EUR"}, "lt": {"n": "Lietuvių", "c": "EUR"}, "is": {"n": "Íslenska", "c": "ISK"}, "ga": {"n": "Gaeilge", "c": "EUR"}, "mt": {"n": "Malti", "c": "EUR"}, "sq": {"n": "Shqip", "c": "ALL"}, "mk": {"n": "Македонски", "c": "MKD"}, "tr": {"n": "Türkçe", "c": "TRY"}, "zh": {"n": "中文", "c": "CNY"}, "ja": {"n": "日本語", "c": "JPY"}};
+  var D = {"USD": [3000, 249], "EUR": [2500, 199], "UAH": [25000, 3999], "PLN": [6500, 899], "CZK": [40000, 4990], "RSD": [100000, 19990], "BAM": [1800, 299], "BGN": [2200, 399], "RON": [5000, 899], "HUF": [450000, 79990], "SEK": [30000, 2490], "DKK": [25000, 1999], "NOK": [35000, 2990], "ISK": [600000, 29990], "ALL": [70000, 14990], "MKD": [40000, 9990], "TRY": [40000, 5999], "CNY": [9000, 1999], "JPY": [300000, 29800], "GBP": [2500, 199], "CHF": [5500, 299]};
+  var CURS = ["UAH", "USD", "EUR", "GBP", "PLN", "CZK", "HUF", "RON", "BGN", "RSD", "BAM", "MKD", "ALL", "CHF", "SEK", "DKK", "NOK", "ISK", "TRY", "CNY", "JPY"], CC = {"AT": "EUR", "BE": "EUR", "HR": "EUR", "CY": "EUR", "EE": "EUR", "FI": "EUR", "FR": "EUR", "DE": "EUR", "GR": "EUR", "IE": "EUR", "IT": "EUR", "LV": "EUR", "LT": "EUR", "LU": "EUR", "MT": "EUR", "NL": "EUR", "PT": "EUR", "SK": "EUR", "SI": "EUR", "ES": "EUR", "BG": "EUR", "ME": "EUR", "XK": "EUR", "AD": "EUR", "MC": "EUR", "SM": "EUR", "VA": "EUR", "UA": "UAH", "PL": "PLN", "CZ": "CZK", "HU": "HUF", "RO": "RON", "RS": "RSD", "BA": "BAM", "MK": "MKD", "AL": "ALL", "CH": "CHF", "LI": "CHF", "SE": "SEK", "DK": "DKK", "NO": "NOK", "IS": "ISK", "TR": "TRY", "CN": "CNY", "JP": "JPY", "GB": "GBP", "US": "USD"}, CL = {"UA": "uk", "PL": "pl", "DE": "de", "AT": "de", "CH": "de", "LI": "de", "FR": "fr", "BE": "fr", "LU": "fr", "MC": "fr", "ES": "es", "AD": "es", "IT": "it", "SM": "it", "PT": "pt", "BR": "pt", "NL": "nl", "CZ": "cs", "SK": "sk", "SI": "sl", "HR": "hr", "RS": "sr", "ME": "sr", "BA": "bs", "BG": "bg", "RO": "ro", "MD": "ro", "HU": "hu", "GR": "el", "CY": "el", "SE": "sv", "DK": "da", "NO": "nb", "FI": "fi", "EE": "et", "LV": "lv", "LT": "lt", "IS": "is", "AL": "sq", "XK": "sq", "MK": "mk", "TR": "tr", "CN": "zh", "TW": "zh", "HK": "zh", "JP": "ja", "GB": "en", "IE": "en", "MT": "en", "US": "en"}, TZ = {"Europe/Kyiv": "UA", "Europe/Kiev": "UA", "Europe/Uzhgorod": "UA", "Europe/Zaporozhye": "UA", "Europe/Simferopol": "UA", "Europe/Warsaw": "PL", "Europe/Berlin": "DE", "Europe/Busingen": "DE", "Europe/Vienna": "AT", "Europe/Zurich": "CH", "Europe/Vaduz": "LI", "Europe/Paris": "FR", "Europe/Brussels": "BE", "Europe/Luxembourg": "LU", "Europe/Monaco": "MC", "Europe/Madrid": "ES", "Atlantic/Canary": "ES", "Europe/Andorra": "AD", "Europe/Rome": "IT", "Europe/San_Marino": "SM", "Europe/Lisbon": "PT", "Atlantic/Madeira": "PT", "Atlantic/Azores": "PT", "Europe/Amsterdam": "NL", "Europe/Prague": "CZ", "Europe/Bratislava": "SK", "Europe/Ljubljana": "SI", "Europe/Zagreb": "HR", "Europe/Belgrade": "RS", "Europe/Podgorica": "ME", "Europe/Sarajevo": "BA", "Europe/Sofia": "BG", "Europe/Bucharest": "RO", "Europe/Chisinau": "MD", "Europe/Budapest": "HU", "Europe/Athens": "GR", "Asia/Nicosia": "CY", "Europe/Nicosia": "CY", "Europe/Stockholm": "SE", "Europe/Copenhagen": "DK", "Europe/Oslo": "NO", "Europe/Helsinki": "FI", "Europe/Tallinn": "EE", "Europe/Riga": "LV", "Europe/Vilnius": "LT", "Atlantic/Reykjavik": "IS", "Europe/Dublin": "IE", "Europe/Malta": "MT", "Europe/Tirane": "AL", "Europe/Skopje": "MK", "Europe/Istanbul": "TR", "Asia/Istanbul": "TR", "Asia/Shanghai": "CN", "Asia/Urumqi": "CN", "Asia/Hong_Kong": "HK", "Asia/Taipei": "TW", "Asia/Tokyo": "JP", "Europe/London": "GB", "Europe/Belfast": "GB", "America/Sao_Paulo": "BR"};
   var SB_URL = 'https://uduswagjwqvvsepovomj.supabase.co';
   var SB_KEY = 'sb_publishable_8kXerIIidiRcnew5ZISuEA_C5eGrAVS';
-  var lang = 'en';
+  var lang = 'en', cur = 'USD', touched = false;
+
+  function country() {
+    try {
+      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      if (TZ[tz]) return TZ[tz];
+      if (tz && tz.indexOf('America/') === 0) return 'US';
+    } catch (e) {}
+    var list = navigator.languages || [navigator.language || ''];
+    for (var i = 0; i < list.length; i++) {
+      var m = /^[a-z]{2,3}[-_]([A-Z]{2})$/i.exec(list[i]);
+      if (m) return m[1].toUpperCase();
+    }
+    return '';
+  }
+  var CTRY = country();
 
   function pick() {
     var saved = localStorage.getItem('tp-lang');
     if (saved && T[saved]) return saved;
     var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
-    for (var i = 0; i < list.length; i++) {
+    var first = String(list[0] || 'en').slice(0, 2).toLowerCase();
+    if (first === 'no' || first === 'nn') first = 'nb';
+    // A browser in a language of ours (other than the default English) wins; otherwise the country decides.
+    if (T[first] && first !== 'en') return first;
+    if (CL[CTRY]) return CL[CTRY];
+    if ((first === 'ru' || first === 'be') && (!CTRY || CTRY === 'UA')) return 'uk';
+    for (var i = 1; i < list.length; i++) {
       var c = String(list[i]).slice(0, 2).toLowerCase();
-      if (c === 'no' || c === 'nn') c = 'nb';
-      if (c === 'ru' || c === 'be') c = 'uk';
       if (T[c]) return c;
     }
     return 'en';
+  }
+
+  function pickCur(l) {
+    var saved = localStorage.getItem('tp-cur');
+    if (saved && D[saved]) return saved;
+    if (CC[CTRY]) return CC[CTRY];
+    return M[l].c;
+  }
+
+  function setCur(c, keepValues) {
+    cur = c;
+    document.getElementById('cc').value = c;
+    document.querySelectorAll('.cur').forEach(function (el) { el.textContent = c; });
+    if (!keepValues) {
+      document.getElementById('ci').value = D[c][0];
+      document.getElementById('cp').value = D[c][1];
+    }
+    calc();
   }
 
   function fmt(n, digits) {
@@ -1919,11 +1958,8 @@
     });
     var sel = document.getElementById('lang');
     if (sel) sel.value = l;
-    var m = M[l];
-    document.querySelectorAll('.cur').forEach(function (el) { el.textContent = m.c; });
-    document.getElementById('ci').value = m.i;
-    document.getElementById('cp').value = m.p;
-    calc();
+    if (!localStorage.getItem('tp-cur') && !touched) setCur(CC[CTRY] || M[l].c, false);
+    else calc();
   }
 
   function uid() {
@@ -1965,7 +2001,21 @@
     localStorage.setItem('tp-lang', sel.value);
     apply(sel.value);
   });
-  ['ci', 'cw', 'cp'].forEach(function (id) { document.getElementById(id).addEventListener('input', calc); });
+  var cs = document.getElementById('cc');
+  CURS.forEach(function (c) {
+    var o = document.createElement('option');
+    o.value = c; o.textContent = c;
+    cs.appendChild(o);
+  });
+  cs.addEventListener('change', function () {
+    localStorage.setItem('tp-cur', cs.value);
+    setCur(cs.value, touched);
+  });
+  ['ci', 'cw', 'cp'].forEach(function (id) {
+    document.getElementById(id).addEventListener('input', function () { touched = true; calc(); });
+  });
   document.getElementById('nform').addEventListener('submit', notify);
-  apply(pick());
+  var first = pick();
+  setCur(pickCur(first), false);
+  apply(first);
 })();
