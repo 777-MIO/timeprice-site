@@ -4,16 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TimePrice — see every price in hours of your life</title>
-<meta name="description" content="TimePrice is a browser extension that shows how many hours of your work each price costs, right next to the price on Amazon, Allegro, eBay, Zalando and 40+ shops.">
+<meta name="description" content="TimePrice is a browser extension that shows how many hours of your work each price costs, right next to the price on Amazon, eBay, Allegro, Zalando and 40+ hand-tuned shops. 34 languages, any currency.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TimePrice — see every price in hours of your life">
+<meta property="og:description" content="A badge next to every price: how many hours you have to work for it. Chrome and Edge, 34 languages, any currency.">
+<meta property="og:url" content="https://777-mio.github.io/timeprice-site/">
+<meta property="og:image" content="https://777-mio.github.io/timeprice-site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://777-mio.github.io/timeprice-site/og.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap row">
     <a class="logo" href="./">⏱ TimePrice</a>
-    <nav class="langs" aria-label="Language">
-      <button data-lang="en">EN</button><button data-lang="pl">PL</button><button data-lang="uk">UA</button>
-    </nav>
+    <label class="langs"><span aria-hidden="true">🌐</span><select id="lang" aria-label="Language"></select></label>
   </div>
 </header>
 
@@ -21,20 +28,37 @@
 <section class="hero wrap">
   <div class="hero-text">
     <h1 data-i18n="h1">See every price in hours of your life</h1>
-    <p class="lead" data-i18n="lead">TimePrice puts a small badge next to each price in online shops: how many hours you have to work to pay for it. That pause is often enough to skip an impulse buy.</p>
+    <p data-i18n="lead" class="lead">TimePrice puts a small badge next to each price in online shops: how many hours you have to work to pay for it. That pause is often enough to skip an impulse buy.</p>
     <a class="cta" href="#install" data-i18n="cta">Add to Chrome — free</a>
-    <p class="small" data-i18n="ctaNote">Works in Chrome and Edge. 34 languages, any currency.</p>
+    <p data-i18n="ctaNote" class="small">Works in Chrome and Edge. 34 languages, any currency.</p>
   </div>
   <div class="mock" aria-hidden="true">
     <div class="card">
       <div class="img">🎧</div>
-      <p class="pname">Wireless headphones</p>
+      <p class="pname" data-i18n="pn1">Wireless headphones</p>
       <p class="price">$249.00 <span class="badge">⏱ 16.6 h</span></p>
     </div>
     <div class="card">
       <div class="img">👟</div>
-      <p class="pname">Running shoes</p>
+      <p class="pname" data-i18n="pn2">Running shoes</p>
       <p class="price">$129.00 <span class="badge">⏱ 8.6 h</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap calc" id="calc">
+  <h2 data-i18n="calcTitle">How many hours does it really cost?</h2>
+  <p data-i18n="calcLead" class="sub">Try it right here. The extension does this next to every price, automatically.</p>
+  <div class="calc-box">
+    <div class="fields">
+      <label><span data-i18n="calcIncome">Net income per month</span><span class="in"><input id="ci" inputmode="decimal" value="3000"><i class="cur">USD</i></span></label>
+      <label><span data-i18n="calcHours">Work hours per week</span><span class="in"><input id="cw" inputmode="decimal" value="40"></span></label>
+      <label><span data-i18n="calcPrice">Price</span><span class="in"><input id="cp" inputmode="decimal" value="249"><i class="cur">USD</i></span></label>
+    </div>
+    <div class="result" aria-live="polite">
+      <p class="big">⏱ <b id="ch">14.4</b></p>
+      <p data-i18n="calcH" class="unit">hours of your work</p>
+      <p class="days"><b id="cd">1.8</b> <span data-i18n="calcD">workdays</span></p>
     </div>
   </div>
 </section>
@@ -48,6 +72,22 @@
   </ol>
 </section>
 
+<section class="wrap shots">
+  <h2 data-i18n="shotsTitle">See it in action</h2>
+  <div class="gallery">
+    <figure class="wide"><img src="shot-badges.webp" width="1400" height="890" alt="TimePrice badges next to prices in a shop"><figcaption data-i18n="shot1">Badges right next to every price</figcaption></figure>
+    <figure class="wide"><img src="shot-details.webp" width="1400" height="890" alt="TimePrice badge details: workdays, 10-year cost, goal"><figcaption data-i18n="shot2">Tap a badge: workdays, 10-year cost, your goal</figcaption></figure>
+    <figure class="narrow"><img src="shot-popup.webp" width="600" height="947" alt="TimePrice settings popup"><figcaption data-i18n="shot3">Set your income once, in the popup</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap shops">
+  <h2 data-i18n="shopsTitle">Hand-tuned for 40+ top shops</h2>
+  <p data-i18n="shopsLead" class="sub">For each of these stores we built a dedicated integration, so the badge lands exactly next to the real price, even on sales and in carousels. And TimePrice works on practically any other shop too.</p>
+  <ul class="chips"><li>Amazon</li><li>eBay</li><li>AliExpress</li><li>Temu</li><li>Shein</li><li>Etsy</li><li>Zalando</li><li>Zara</li><li>H&amp;M</li><li>ASOS</li><li>IKEA</li><li>Apple</li><li>Farfetch</li><li>SSENSE</li><li>Net-a-Porter</li><li>Mr Porter</li><li>Mytheresa</li><li>YOOX</li><li>Nordstrom</li><li>Macy’s</li><li>Zappos</li><li>6pm</li><li>TJ Maxx</li><li>TK Maxx</li><li>The Iconic</li><li>Vinted</li><li>Depop</li><li>Grailed</li><li>Poshmark</li><li>StockX</li><li>GOAT</li><li>Rakuten</li><li>Airbnb</li><li>Allegro</li><li>OLX</li><li>Ceneo</li><li>Empik</li><li>Media Expert</li><li>RTV Euro AGD</li><li>Rossmann</li><li>Rozetka</li><li>Comfy</li><li>Prom</li></ul>
+  <p data-i18n="shopsAny" class="any">+ thousands of other online shops</p>
+</section>
+
 <section class="wrap pricing" id="pricing">
   <h2 data-i18n="priceTitle">Plans</h2>
   <div class="plans">
@@ -55,7 +95,7 @@
       <h3>Free</h3>
       <p class="amount">$0</p>
       <ul>
-        <li data-i18n="f1">Amazon, AliExpress, Rozetka</li>
+        <li>Amazon, AliExpress, Rozetka</li>
         <li data-i18n="f2">Hours and workdays on every price</li>
         <li data-i18n="f3">Any currency, 34 languages</li>
       </ul>
@@ -70,21 +110,29 @@
         <li data-i18n="p3">Savings goals and a report of hours saved</li>
         <li data-i18n="p4">10-year opportunity cost and reminders</li>
       </ul>
-      <p class="small" data-i18n="trial">Try Pro free for 7 days.</p>
+      <p data-i18n="trial" class="small">Try Pro free for 7 days.</p>
     </div>
   </div>
 </section>
 
 <section class="wrap faq">
-  <h2>FAQ</h2>
-  <details><summary data-i18n="q1">Does TimePrice see what I buy?</summary><p data-i18n="a1">No. Your income and settings stay in your browser. We collect only anonymous usage events and anonymous price points; see the <a href="privacy.html">Privacy Policy</a>.</p></details>
+  <h2 data-i18n="faqTitle">FAQ</h2>
+  <details><summary data-i18n="q1">Does TimePrice see what I buy?</summary><p data-i18n="a1">No. Your income and settings stay in your browser. We collect only anonymous usage events and anonymous price points. <a href="privacy.html">Privacy Policy</a></p></details>
   <details><summary data-i18n="q2">Why does it need access to all sites?</summary><p data-i18n="a2">Prices appear on thousands of shop pages. The extension reads only the prices on the page you open and draws the badge next to them.</p></details>
-  <details><summary data-i18n="q3">Can I get a refund?</summary><p data-i18n="a3">Yes, within 14 days of purchase. See the <a href="refund.html">Refund Policy</a>.</p></details>
+  <details><summary data-i18n="q3">Can I get a refund?</summary><p data-i18n="a3">Yes, within 14 days of purchase. <a href="refund.html">Refund Policy</a></p></details>
 </section>
 
 <section class="wrap install" id="install">
-  <h2 data-i18n="instTitle">Install</h2>
-  <p data-i18n="instText">TimePrice is being reviewed by the Chrome Web Store. The install link appears here as soon as it is approved.</p>
+  <div class="notify">
+    <h2 data-i18n="notifyTitle">Be first at launch</h2>
+    <p data-i18n="notifyLead" class="sub">TimePrice is in Chrome Web Store review right now. Leave your email: we’ll write once on launch day, so you can grab the $29.99 lifetime deal before the 500 spots are gone.</p>
+    <form id="nform" class="nform" novalidate>
+      <input type="email" name="email" required autocomplete="email" placeholder="you@email.com" aria-label="Email">
+      <button type="submit" data-i18n="notifyBtn">Notify me</button>
+    </form>
+    <p id="nmsg" class="nmsg" aria-live="polite"></p>
+    <p data-i18n="notifyNote" class="small">One email at launch. No spam.</p>
+  </div>
 </section>
 </main>
 

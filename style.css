@@ -6,8 +6,8 @@ a{color:var(--accent)}
 .row{display:flex;align-items:center;justify-content:space-between}
 .top{border-bottom:1px solid var(--border);padding:14px 0}
 .logo{font-weight:700;color:var(--text);text-decoration:none;font-size:18px}
-.langs button{background:none;border:1px solid var(--border);color:var(--muted);border-radius:8px;padding:4px 10px;margin-left:6px;cursor:pointer}
-.langs button.on{color:var(--text);border-color:var(--accent)}
+.langs{display:flex;align-items:center;gap:6px;color:var(--muted)}
+.langs select{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px 10px;font:inherit;font-size:14px;cursor:pointer}
 .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:48px}
 h1{font-size:44px;line-height:1.1;margin:0 0 16px}
 h2{font-size:28px;margin:0 0 20px}
@@ -43,4 +43,35 @@ details p{color:var(--muted);margin:10px 0 0}
 .legal h1{font-size:32px}
 .legal h2{font-size:20px;margin-top:28px}
 .legal p,.legal li{color:#cfd4dd}
-@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}h1{font-size:32px}.steps,.plans{grid-template-columns:1fr}}
+.sub{color:var(--muted);margin:-8px 0 22px;max-width:720px}
+.calc-box{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.fields{display:grid;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+.fields label{display:grid;gap:6px;color:var(--muted);font-size:14px}
+.in{display:flex;align-items:center;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:0 12px}
+.in:focus-within{border-color:var(--accent)}
+.calc-box>*{min-width:0}
+.in input{flex:1;min-width:0;width:100%;background:none;border:0;color:var(--text);font:inherit;font-size:18px;padding:10px 0;outline:none}
+.in i{font-style:normal;color:var(--muted);font-size:14px}
+.result{background:linear-gradient(160deg,rgba(52,211,153,.18),rgba(52,211,153,.04));border:1px solid var(--accent);border-radius:14px;padding:24px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.result .big{font-size:56px;font-weight:800;margin:0;line-height:1;color:var(--accent)}
+.result .unit{margin:8px 0 14px;font-size:18px}
+.result .days{margin:0;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:1fr 1fr .62fr;gap:16px}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:10px;display:flex;flex-direction:column}
+.gallery img{width:100%;height:270px;object-fit:cover;object-position:top left;border-radius:8px;display:block}
+.gallery figcaption{color:var(--muted);font-size:14px;padding:10px 6px 4px}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.chips li::before{content:'✓ ';color:var(--accent)}
+.any{color:var(--accent);font-weight:600;margin:16px 0 0}
+.notify{background:var(--card);border:1px solid var(--accent);border-radius:18px;padding:32px;text-align:center}
+.notify .sub{margin:0 auto 20px}
+.nform{display:flex;gap:10px;max-width:480px;margin:0 auto}
+.nform input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--border);border-radius:12px;color:var(--text);font:inherit;padding:13px 14px}
+.nform input:focus{outline:none;border-color:var(--accent)}
+.nform button{background:var(--accent);color:#06281c;font:inherit;font-weight:700;border:0;border-radius:12px;padding:13px 20px;cursor:pointer}
+.nform button:disabled{opacity:.6;cursor:default}
+.nform.done{display:none}
+.nmsg{min-height:1em;margin:12px 0 4px;font-weight:600}
+.nmsg.ok{color:var(--accent)}.nmsg.err{color:#f87171}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}h1{font-size:32px}.steps,.plans,.calc-box,.gallery{grid-template-columns:1fr}.gallery img{height:auto}.gallery .narrow img{height:360px;object-fit:cover}.nform{flex-direction:column}.result .big{font-size:44px}}
