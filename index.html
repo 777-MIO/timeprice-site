@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TimePrice — see every price in hours of your life</title>
+<meta name="description" content="TimePrice is a browser extension that shows how many hours of your work each price costs, right next to the price on Amazon, Allegro, eBay, Zalando and 40+ shops.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap row">
+    <a class="logo" href="./">⏱ TimePrice</a>
+    <nav class="langs" aria-label="Language">
+      <button data-lang="en">EN</button><button data-lang="pl">PL</button><button data-lang="uk">UA</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1 data-i18n="h1">See every price in hours of your life</h1>
+    <p class="lead" data-i18n="lead">TimePrice puts a small badge next to each price in online shops: how many hours you have to work to pay for it. That pause is often enough to skip an impulse buy.</p>
+    <a class="cta" href="#install" data-i18n="cta">Add to Chrome — free</a>
+    <p class="small" data-i18n="ctaNote">Works in Chrome and Edge. 34 languages, any currency.</p>
+  </div>
+  <div class="mock" aria-hidden="true">
+    <div class="card">
+      <div class="img">🎧</div>
+      <p class="pname">Wireless headphones</p>
+      <p class="price">$249.00 <span class="badge">⏱ 16.6 h</span></p>
+    </div>
+    <div class="card">
+      <div class="img">👟</div>
+      <p class="pname">Running shoes</p>
+      <p class="price">$129.00 <span class="badge">⏱ 8.6 h</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap how">
+  <h2 data-i18n="howTitle">How it works</h2>
+  <ol class="steps">
+    <li><b data-i18n="s1t">Enter your income</b><span data-i18n="s1">Monthly net pay and hours worked. It stays in your browser.</span></li>
+    <li><b data-i18n="s2t">Shop as usual</b><span data-i18n="s2">Next to each price you see what it costs in hours and workdays.</span></li>
+    <li><b data-i18n="s3t">Decide consciously</b><span data-i18n="s3">Freeze a purchase for 48 hours, track a goal, see the hours you saved.</span></li>
+  </ol>
+</section>
+
+<section class="wrap pricing" id="pricing">
+  <h2 data-i18n="priceTitle">Plans</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Free</h3>
+      <p class="amount">$0</p>
+      <ul>
+        <li data-i18n="f1">Amazon, AliExpress, Rozetka</li>
+        <li data-i18n="f2">Hours and workdays on every price</li>
+        <li data-i18n="f3">Any currency, 34 languages</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <h3>Pro</h3>
+      <p class="amount">$4.99 <small data-i18n="perMonth">/ month</small></p>
+      <p class="alt"><span data-i18n="orYear">or $24.99 / year</span> · <span data-i18n="orLife">$29.99 lifetime for the first 500 buyers</span></p>
+      <ul>
+        <li data-i18n="p1">Every shop: eBay, Allegro, Zalando, ASOS, Farfetch, OLX and 40+ more</li>
+        <li data-i18n="p2">Purchase freeze vault (48 hours)</li>
+        <li data-i18n="p3">Savings goals and a report of hours saved</li>
+        <li data-i18n="p4">10-year opportunity cost and reminders</li>
+      </ul>
+      <p class="small" data-i18n="trial">Try Pro free for 7 days.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap faq">
+  <h2>FAQ</h2>
+  <details><summary data-i18n="q1">Does TimePrice see what I buy?</summary><p data-i18n="a1">No. Your income and settings stay in your browser. We collect only anonymous usage events and anonymous price points; see the <a href="privacy.html">Privacy Policy</a>.</p></details>
+  <details><summary data-i18n="q2">Why does it need access to all sites?</summary><p data-i18n="a2">Prices appear on thousands of shop pages. The extension reads only the prices on the page you open and draws the badge next to them.</p></details>
+  <details><summary data-i18n="q3">Can I get a refund?</summary><p data-i18n="a3">Yes, within 14 days of purchase. See the <a href="refund.html">Refund Policy</a>.</p></details>
+</section>
+
+<section class="wrap install" id="install">
+  <h2 data-i18n="instTitle">Install</h2>
+  <p data-i18n="instText">TimePrice is being reviewed by the Chrome Web Store. The install link appears here as soon as it is approved.</p>
+</section>
+</main>
+
+<footer class="wrap foot">
+  <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a> · <a href="refund.html">Refund Policy</a> · <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>
+  <p class="small">© 2026 TimePrice · {{OWNER_NAME}}</p>
+</footer>
+
+<script src="i18n.js"></script>
+</body>
+</html>
