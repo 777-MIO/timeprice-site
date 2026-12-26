@@ -10,36 +10,37 @@
 <header class="top"><div class="wrap row"><a class="logo" href="./">⏱ TimePrice</a></div></header>
 <main class="wrap legal">
 <h1>Privacy Policy</h1>
-<p>Last updated: 14 December 2026</p>
-<p>This policy explains what the TimePrice browser extension and this website (together, "TimePrice") collect and why. TimePrice is operated by {{OWNER_NAME}} ("we"). Contact: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>.</p>
+<p>Last updated: 25 December 2026</p>
+<p>This policy explains what the TimePrice browser extension and this website (together, "TimePrice") collect and why. TimePrice is operated by the TimePrice developer ("we"). Contact: <a href="mailto:timeprice.official@gmail.com">timeprice.official@gmail.com</a>.</p>
 
 <h2>1. What stays on your device</h2>
 <p>Your income, working hours, currency, language, goals, frozen purchases and display settings are stored in your browser's extension storage. If you are signed in to your browser with sync turned on, the browser may sync these settings between your own devices. We do not receive them.</p>
 
 <h2>2. How the extension reads web pages</h2>
-<p>To show a price in hours, the extension reads price elements on the shopping page you have open and draws a badge next to them. It does not read form fields, passwords, messages or your browsing history, and it does not send page contents to us.</p>
+<p>To show a price in hours, the extension reads price elements on the shopping page you have open and draws a badge next to them. It does not read form fields, passwords, messages or your browsing history, and it does not send page contents to us (section 3 lists what is sent if you allow statistics).</p>
 
 <h2>3. What we collect</h2>
-<p>The extension creates a random installation ID that is not linked to your name, email or browser account. With that ID we collect:</p>
+<p><b>The extension</b> sends no usage data until you press "Allow" on the statistics card in its popup. You can switch this on or off in the popup settings at any time. If you allow it, the extension sends the following with a random installation ID that is not linked to your name, email or browser account:</p>
 <ul>
-  <li><b>Usage events:</b> the event type (for example install, upgrade screen opened, trial started, purchase frozen), the shop's domain name, the interface language and the extension version.</li>
-  <li><b>Anonymous price points:</b> for product pages, a one-way hash of the product address, the shop's domain, the price, the list price and the currency, at most once per product per day. We use them to show price history to all users.</li>
+  <li><b>Usage events:</b> the event type (install, purchase frozen, skipped or bought, share card created, your answer to the question about paying for TimePrice), the shop's domain name, the interface language and the extension version.</li>
+  <li><b>Price points:</b> for product pages, a one-way hash of the product address, the shop's domain, the price, the list price and the currency, at most once per product per day. We use them to show price history to users.</li>
   <li><b>Hours-saved total:</b> the number of hours you saved in the last 30 days, used to show how you compare with other users.</li>
-  <li><b>Contact you give us:</b> if you enter an email address or Telegram handle in the extension, we store it with the installation ID to contact you about TimePrice Pro.</li>
-  <li><b>Launch notification:</b> if you enter your email address in the form on this website, we store it to send you one message when TimePrice launches.</li>
-  <li><b>Purchases:</b> if you buy TimePrice Pro, the payment provider that sells it to you processes your payment details. We receive only what we need to activate your license, such as your email address, the plan and its status.</li>
 </ul>
+<p><b>Early-user list:</b> while places are open, the popup asks our server whether any are left; this request contains no user data. If you choose to submit your email address there, we store it with your place number, the installation ID, the interface language and the date. We use it to keep your free access after updates or reinstallation and to write to you about TimePrice.</p>
+<p><b>Problem reports:</b> if you send the “Report a problem” form in the popup, we receive the text you write, the photo you attach, your email address if you enter it, the installation ID, the interface language, the extension version and your browser and system name. Nothing is sent until you press Send. We use reports only to fix the problem and to answer you.</p>
+<p>We never receive your income, your name or the addresses of the pages you visit.</p>
+<p><b>This website:</b> if you enter your email address in the launch form, we store it with your interface language to send you one message when TimePrice launches.</p>
 <p>We do not sell personal data and do not use it for advertising.</p>
 
 <h2>4. Third parties</h2>
 <ul>
-  <li><b>Supabase</b> stores the data in section 3 on our behalf.</li>
-  <li><b>open.er-api.com</b> provides exchange rates. The extension requests the rate table; no personal data is sent.</li>
-  <li><b>Payment provider</b> (named at checkout) sells TimePrice Pro as merchant of record and handles payment, tax and invoices under its own privacy policy.</li>
+  <li><b>open.er-api.com</b> provides exchange rates. The extension downloads the rate table and sends no personal data; like any web server, it sees the IP address of the request.</li>
+  <li><b>Supabase</b> stores the data described in section 3 on our behalf.</li>
+  <li><b>Google</b> (Gmail and Apps Script) delivers problem reports to our support mailbox.</li>
 </ul>
 
 <h2>5. Retention and your rights</h2>
-<p>Usage events and price points are kept for up to 24 months. Contacts are kept until you ask us to delete them. You can ask us to access or delete data linked to your installation ID or email by writing to <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>. Uninstalling the extension deletes everything stored in your browser.</p>
+<p>Usage events, price points and hours-saved totals are kept for up to 24 months. Photos in problem reports are deleted from our database after 60 days and the reports themselves after a year; copies in our mailbox are deleted once the problem is solved, within a year at the latest. Email addresses from the website form are kept until the launch message is sent. Early-user entries are kept for as long as TimePrice exists, because they prove your free access. You can ask us to delete your data at any time by writing to <a href="mailto:timeprice.official@gmail.com">timeprice.official@gmail.com</a>. Uninstalling the extension deletes what it stored in your browser.</p>
 
 <h2>6. Chrome Web Store Limited Use</h2>
 <p>The use of information received from the extension adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. Data is used only to provide and improve TimePrice's single purpose: showing prices in hours of work.</p>
@@ -47,6 +48,6 @@
 <h2>7. Changes</h2>
 <p>We will post any change to this policy on this page and update the date above.</p>
 </main>
-<footer class="wrap foot"><a href="./">Home</a> · <a href="terms.html">Terms</a> · <a href="refund.html">Refund Policy</a></footer>
+<footer class="wrap foot"><a href="./">Home</a> · <a href="terms.html">Terms</a></footer>
 </body>
 </html>
